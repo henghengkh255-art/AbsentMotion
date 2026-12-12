@@ -1,2 +1,3 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+shared/assets/help/** linguist-generated
+site/** linguist-documentation
+tools/skia-patches/*.patch -text
